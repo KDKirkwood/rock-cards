@@ -1,0 +1,84 @@
+@font-face {
+  font-family: RockFont;
+  src: url("Funkrocker.otf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.masthead {
+  background: rgb(230, 221, 221);
+  height: 5em;
+}
+
+.centeredText {
+  text-align: center;
+}
+
+.site-title {
+  color: white;
+  font-family: RockFont;
+  font-size: 80px;
+  font-weight: bolder;
+  margin: 0;
+}
+
+h4 {
+  font-family: RockFont;
+}
+
+/* cards */
+.column {
+  float: left;
+  width: 25%;
+  padding: 0 10px;
+}
+
+.row {
+  margin: 20px -5px 0 -5px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  text-align: center;
+  background-color: #f1f1f1;
+  margin-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+}
+
+/* break points */
+@media screen and (max-width: 850px) {
+  .column {
+    width: 50%;
+    display: block;
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+
+.fixed-it {
+  clear: both;
+  padding: 20px;
+}
